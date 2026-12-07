@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.streamlit/secrets.toml
+
+# Keep datasets and trained weights out of Git unless intentionally added.
+data/
+dataset/
+datasets/
+models/*.keras
