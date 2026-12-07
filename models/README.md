@@ -1,0 +1,1 @@
+Place the compatible trained CNN model here as `best_cnn_model.keras`. The model is not included in this repository. Do not commit patient data or model files unless you have permission to redistribute them.
