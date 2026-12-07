@@ -1,0 +1,9 @@
+streamlit>=1.32
+tensorflow>=2.15
+numpy
+opencv-python-headless
+pandas
+Pillow
+scikit-learn
+matplotlib
+seaborn
